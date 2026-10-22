@@ -1,4 +1,4 @@
-4.1 Establishing Functions
+<!--StartFragment--><h2 data-pm-slice="1 3 []"><span>4.1 Estblishing Functions</span></h2>
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -47,16 +47,12 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
-	{font-size:18.0pt;
-	font-weight:700;
-	vertical-align:middle;}
-.xl64
+.xl65
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
 	white-space:normal;}
-.xl65
+.xl66
 	{vertical-align:middle;
 	white-space:normal;}
 -->
@@ -66,22 +62,19 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-  |   |   |  
--- | -- | -- | --
-Establishing   Functions – Chess Bot Project |  
-  |   |   |  
-Serial   No. | Functions from User Perspective | Functions from Designer   Perspective |  
-1 | Enter or make a chess move | Detect and process the   player's move using sensors or user input |  
-2 | Play   against the Chess Bot | Analyze the chessboard using a chess-playing algorithm |  
-3 | Receive a valid move from the   bot | Generate legal moves and   evaluate possible positions |  
-4 | See the   bot move chess pieces automatically | Control motors and the mechanical movement system |  
-5 | Ensure chess pieces reach the   correct squares | Verify piece positions and   correct movement errors |  
-6 | Know the   current game status | Display whose turn it is and indicate check, checkmate, or stalemate |  
-7 | Play according to standard chess   rules | Validate moves and maintain   the digital board state |  
-8 | Play   smoothly within the time limit | Manage player turns and the 10-minute timer for each player |  
-9 | Easily understand and operate   the system | Design a simple and   user-friendly interface |  
-10 | Use an   affordable and reliable Chess Bot | Select suitable hardware and software within the ₹6,000 budget |  
-  |   |   |  
+  |   |  
+-- | -- | --
+Serial   No. | Functions from User Perspective | Functions from Designer   Perspective
+1 | Enter or make a chess move | Detect and process the   player's move using sensors or user input
+2 | Play   against the Chess Bot | Analyze the chessboard using a chess-playing algorithm
+3 | Receive a valid move from the   bot | Generate legal moves and   evaluate possible positions
+4 | See the   bot move chess pieces automatically | Control motors and the mechanical movement system
+5 | Ensure chess pieces reach the   correct squares | Verify piece positions and   correct movement errors
+6 | Know the   current game status | Display whose turn it is and indicate check, checkmate, or stalemate
+7 | Play according to standard chess   rules | Validate moves and maintain   the digital board state
+8 | Play   smoothly within the time limit | Manage player turns and the 10-minute timer for each player
+9 | Easily understand and operate   the system | Design a simple and   user-friendly interface
+10 | Use an   affordable and reliable Chess Bot | Select suitable hardware and software within the ₹6,000 budget
 
 
 
